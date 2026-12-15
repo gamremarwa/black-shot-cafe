@@ -1,0 +1,11 @@
+document.getElementById('y').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const tabs=[...document.querySelectorAll('.tabs a')];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){tabs.forEach(t=>t.classList.toggle('active',t.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('.cat').forEach(s=>spy.observe(s));
+const lb=document.getElementById('lb'),lbImg=lb.querySelector('img'),lbCap=lb.querySelector('p');
+document.querySelectorAll('.g').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();lbImg.src=a.href;lbImg.alt=a.dataset.cap;lbCap.textContent=a.dataset.cap;lb.hidden=false}));
+const close=()=>{lb.hidden=true;lbImg.src=''};
+lb.addEventListener('click',e=>{if(e.target!==lbImg)close()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
