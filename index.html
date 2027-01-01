@@ -22,7 +22,7 @@
       <span class="brand-txt"><b>BLACK</b><i>Shot</i><small>CAFÉ</small></span>
     </a>
     <div class="top-actions">
-      <a class="icon-btn" href="https://www.instagram.com/black_.shot.1" target="_blank" rel="noopener" aria-label="انستغرام">
+      <a class="icon-btn ig" href="https://www.instagram.com/black_.shot.1" target="_blank" rel="noopener" aria-label="انستغرام">
         <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" class="fill"/></svg>
       </a>
       <button class="cart-btn" id="openCart" aria-label="السلة">
@@ -34,17 +34,15 @@
   </div>
 </header>
 
+<p class="closed" id="closed" hidden></p>
 <section class="hero">
   <div class="wrap hero-in">
     <div class="hero-txt">
-      <p class="pill">🛵 توصيل سريع لباب البيت</p>
-      <h1>اطلب مشروبك المفضّل<br><span>بكبسة زر</span></h1>
-      <p class="lead">ميلك شيك، سموذي، كوكتيلات فواكه طبيعية، موهيتو، آيسات، ووافل وكريب طازة.</p>
-      <div class="delivery">
-        <div><b>₪7</b><span>توصيل داخل طوباس</span></div>
-        <div><b>₪15</b><span>المناطق المجاورة</span></div>
-      </div>
-      <p class="note-sm">لا يوجد توصيل لباقي المدن حالياً</p>
+      <p class="pill" id="hBadge">🛵 توصيل سريع لباب البيت</p>
+      <h1><span id="hTitle">اطلب مشروبك المفضّل</span><br><span class="acc" id="hAccent">بكبسة زر</span></h1>
+      <p class="lead" id="hText">ميلك شيك، سموذي، كوكتيلات فواكه طبيعية، موهيتو، آيسات، ووافل وكريب طازة.</p>
+      <div class="delivery" id="hDelivery"></div>
+      <p class="note-sm" id="hNote"></p>
     </div>
     <div class="hero-art" aria-hidden="true">
       <div class="blob"></div>
@@ -72,8 +70,8 @@
     <img src="assets/logo-black.png" alt="Black Shot Café">
     <div>
       <p><b>Black Shot Café</b> — بلاك شوت كافيه</p>
-      <p>التوصيل: داخل طوباس ₪7 • المناطق المجاورة ₪15</p>
-      <a href="https://www.instagram.com/black_.shot.1" target="_blank" rel="noopener">@black_.shot.1 على انستغرام</a>
+      <p>التوصيل: <span id="fDelivery"></span></p>
+      <a class="ig" href="https://www.instagram.com/black_.shot.1" target="_blank" rel="noopener">@black_.shot.1 على انستغرام</a>
     </div>
   </div>
 </footer>
@@ -103,11 +101,8 @@
         <label class="f"><span>رقم الجوال</span><input name="phone" type="tel" inputmode="tel" required placeholder="05XXXXXXXX" dir="ltr"></label>
         <div class="del-only">
           <span class="f-lbl">منطقة التوصيل</span>
-          <div class="areas">
-            <label><input type="radio" name="area" value="tubas" checked><span><b>داخل طوباس</b><small>₪7</small></span></label>
-            <label><input type="radio" name="area" value="near"><span><b>المناطق المجاورة</b><small>₪15</small></span></label>
-          </div>
-          <p class="hint">لا يوجد توصيل لباقي المدن.</p>
+          <div class="areas"></div>
+          <p class="hint" id="dNote"></p>
           <label class="f"><span>العنوان بالتفصيل</span><textarea name="address" rows="2" required placeholder="البلد، الحي، أقرب معلم…"></textarea></label>
         </div>
         <label class="f"><span>ملاحظات (اختياري)</span><textarea name="notes" rows="2" placeholder="مثلاً: بدون سكر، زيادة ثلج…"></textarea></label>

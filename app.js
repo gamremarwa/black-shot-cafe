@@ -1,115 +1,40 @@
-/* ================= إعدادات سهلة التعديل =================
-   رقم واتساب المحل بالصيغة الدولية بدون + أو أصفار بالبداية
-   مثال: 970599123456  (فلسطين 970 / الداخل 972)            */
-const WHATSAPP_NUMBER = "970000000000";
-const DELIVERY = { tubas: { label: "داخل طوباس", fee: 7 }, near: { label: "المناطق المجاورة", fee: 15 } };
-/* ======================================================== */
-
-const S = (m, l) => [{ k: "M", label: "وسط", price: m }, { k: "L", label: "كبير", price: l }];
-const ONE = p => [{ k: "", label: "", price: p }];
-
-const CATS = [
-  { id: "milkshake", name: "ميلك شيك", emoji: "🥤" },
-  { id: "smoothie", name: "سموذي", emoji: "🍹" },
-  { id: "cocktail", name: "كوكتيل فواكه", emoji: "🍓" },
-  { id: "mojito", name: "موهيتو", emoji: "🍋" },
-  { id: "iced", name: "آيسات", emoji: "🧊" },
-  { id: "waffle", name: "وافل وكريب", emoji: "🧇" },
-  { id: "sweets", name: "حلويات", emoji: "🍰" },
-];
-
-const ITEMS = [
-  // ميلك شيك 8/12
-  ["milkshake","pistachio-dubai","بيستاشيو دبي","حليب وآيس كريم مع كريمة الفستق وشعيرية الكنافة المحمصة على طريقة شوكولاتة دبي.",S(8,12)],
-  ["milkshake","cornetto","كورنيتو","ميلك شيك فانيلا مع صوص الشوكولاتة وقطع بسكويت الكورنيتو المقرمش.",S(8,12)],
-  ["milkshake","bamba","بمبا","ميلك شيك بطعم زبدة الفول السوداني مع صوص الكراميل وقطع البمبا.",S(8,12)],
-  ["milkshake","cornflakes","كورن فلكس","حليب وآيس كريم فانيلا مع الكورن فلكس المقرمش وصوص الكراميل.",S(8,12)],
-  ["milkshake","ms-blueberry","بلوبيري","ميلك شيك فانيلا مع صوص التوت الأزرق.",S(8,12)],
-  ["milkshake","ms-strawberry","فراولة","ميلك شيك فانيلا مع الفراولة وصوص الفراولة.",S(8,12)],
-  ["milkshake","mastic","مستكة عربية","ميلك شيك بنكهة المستكة العربية مع رشة فستق حلبي.",S(8,12)],
-  ["milkshake","pistachio-halawa","بيستاشيو حلاوة","ميلك شيك فستق حلبي مع قطع الحلاوة الطحينية.",S(8,12)],
-  ["milkshake","tiramisu","تيراميسو","ميلك شيك قهوة وماسكاربوني مع بسكويت ورشة كاكاو على الوجه.",S(8,12)],
-  ["milkshake","lotus","لوتس","ميلك شيك فانيلا مع صوص اللوتس وبسكويت اللوتس المطحون.",S(8,12)],
-  ["milkshake","cerelac","سيريلاك","ميلك شيك بطعم السيريلاك مع صوص الكراميل.",S(8,12)],
-  ["milkshake","nutella","نوتيلا","ميلك شيك شوكولاتة غني بالنوتيلا.",S(8,12)],
-  ["milkshake","kinder","كيندر","ميلك شيك حليب مع شوكولاتة كيندر وصوص الشوكولاتة.",S(8,12)],
-  ["milkshake","candy","كاندي","ميلك شيك ملوّن بنكهة الحلوى والسكاكر للأطفال والكبار.",S(8,12)],
-  ["milkshake","smurf","سنافر","ميلك شيك أزرق بنكهة العلكة مع صوص الفراولة.",S(8,12)],
-  ["milkshake","oreo","أوريو","ميلك شيك فانيلا مع بسكويت الأوريو المطحون وصوص الشوكولاتة.",S(8,12)],
-  // سموذي 6/10
-  ["smoothie","lemon-mint","ليمون ونعنع","ليمون طازج مع نعنع وثلج مجروش.",S(6,10)],
-  ["smoothie","peach","خوخ","سموذي خوخ مثلج ومنعش.",S(6,10)],
-  ["smoothie","kiwi","كيوي","سموذي كيوي مثلج.",S(6,10)],
-  ["smoothie","pineapple","أناناس","سموذي أناناس استوائي مثلج.",S(6,10)],
-  ["smoothie","blue-ocean","بلو أوشن","سموذي أزرق بنكهة الفواكه الاستوائية.",S(6,10)],
-  ["smoothie","passiflora","بسفلورا","سموذي فاكهة الباشن فروت (بسفلورا).",S(6,10)],
-  ["smoothie","mango","مانجا","سموذي مانجا مثلج.",S(6,10)],
-  ["smoothie","passion","ستريشن","سموذي ستريشن بنكهة الفواكه الحمراء.",S(6,10)],
-  ["smoothie","sm-blueberry","بلوبيري","سموذي توت أزرق مثلج.",S(6,10)],
-  ["smoothie","pinacolada","بنكولادا","أناناس وجوز الهند مع لمسة بلو كوراساو.",S(6,10)],
-  ["smoothie","sm-strawberry","فراولة","سموذي فراولة مثلج.",S(6,10)],
-  ["smoothie","orange","برتقال","سموذي برتقال مثلج.",S(6,10)],
-  ["smoothie","green-apple","تفاح أخضر","سموذي تفاح أخضر حامض ومنعش.",S(6,10)],
-  ["smoothie","raspberry","رازبيري","سموذي توت أحمر (رازبيري).",S(6,10)],
-  // كوكتيل 8/12 و 10/14
-  ["cocktail","fakhfakhina","فخفخينا","كوكتيل فواكه طبيعية مشكلة مع آيس كريم وقشطة وفواكه طازة على الوجه.",S(8,12)],
-  ["cocktail","bongli","بونغلي","كوكتيل فواكه طبيعية مع قطع فواكه طازة.",S(8,12)],
-  ["cocktail","fitness","شيك فتنس","حليب وموز وتمر وشوفان ومكسرات، مشروب صحي ومشبع.",S(8,12)],
-  ["cocktail","mandarin","مندرين","كوكتيل مندرين وفواكه طبيعية مع قطع فواكه.",S(8,12)],
-  ["cocktail","relax","ريلاكس","كوكتيل مانجا وفواكه استوائية مع قطع مانجا طازة.",S(8,12)],
-  ["cocktail","avocado","أفوكادو","أفوكادو طبيعي مع الحليب والعسل، مزيّن بالقشطة والمكسرات.",S(10,14)],
-  ["cocktail","qishta-honey","قشطة وعسل","كوكتيل فواكه مع القشطة البلدي والعسل والمكسرات.",S(10,14)],
-  // موهيتو 10
-  ["mojito","mj-citrus","مكس حوامض","موهيتو ليمون ونعنع مع مزيج الحوامض والصودا.",ONE(10)],
-  ["mojito","mj-blueberry","بلوبيري","موهيتو بالتوت الأزرق والنعنع والصودا.",ONE(10)],
-  ["mojito","mj-black","بلاك","موهيتو بلاك شوت الخاص بطبقات ملوّنة.",ONE(10)],
-  ["mojito","mj-tropical","مكس إستوائي","موهيتو بالفواكه الاستوائية والنعنع.",ONE(10)],
-  ["mojito","mj-orange","أورنس","موهيتو برتقال مع شرائح برتقال ونعنع.",ONE(10)],
-  // آيسات 8/12 و 6/10
-  ["iced","caramel","آيس كراميل","إسبريسو مع حليب بارد وصوص الكراميل والثلج.",S(8,12)],
-  ["iced","ic-pistachio","آيس بيستاشيو","إسبريسو مع حليب بارد وصوص الفستق الحلبي.",S(8,12)],
-  ["iced","mocha","آيس موكا","إسبريسو مع شوكولاتة وحليب بارد.",S(8,12)],
-  ["iced","spanish","آيس سبانش","سبانش لاتيه بارد بالحليب المكثّف المحلّى.",S(8,12)],
-  ["iced","vanilla","آيس فانيلا","إسبريسو مع حليب بارد وسيرب الفانيلا.",S(8,12)],
-  ["iced","iced-coffee","آيس كوفي","قهوة باردة كلاسيكية مع الحليب والثلج.",S(6,10)],
-  ["iced","peach-tea","آيس تي خوخ","شاي مثلج بنكهة الخوخ.",S(6,10)],
-  // وافل وكريب
-  ["waffle","waffle-qishta","وافل قشطة شامية","وافل مع قشطة شامية وفواكه طازة (فراولة، موز، توت) وعسل.",ONE(20)],
-  ["waffle","waffle-italiano","وافل إيطاليانو","وافل مع شوكولاتة وموز وبسكويت ومكسرات.",ONE(17)],
-  ["waffle","sushi-crepe","سوشي كريب","كريب ملفوف ومقطّع على شكل سوشي مع شوكولاتة وكيندر.",ONE(17)],
-  ["waffle","crepe-dubai","كريب دبي","كريب محشي كريمة فستق وكنافة محمصة على طريقة شوكولاتة دبي.",ONE(17)],
-  ["waffle","waffle-classic","وافل كلاسيك","وافل مع شوكولاتة بيضاء وبنية.",ONE(15)],
-  ["waffle","waffle-pistachio","وافل فستق","وافل مع كريمة الفستق ورشة فستق حلبي.",ONE(15)],
-  ["waffle","waffle-lotus","وافل لوتس","وافل مع صوص اللوتس وبسكويت لوتس مطحون.",ONE(15)],
-  ["waffle","waffle-kinder","وافل كيندر","وافل مع شوكولاتة كيندر وصوص الشوكولاتة.",ONE(15)],
-  ["waffle","crepe-pistachio","كريب فستق","كريب محشي كريمة الفستق مع رشة فستق حلبي.",ONE(15)],
-  ["waffle","crepe-lotus","كريب لوتس","كريب محشي صوص اللوتس وبسكويت لوتس.",ONE(15)],
-  ["waffle","crepe-kinder","كريب كيندر","كريب محشي شوكولاتة كيندر.",ONE(15)],
-  ["waffle","fettuccine-crepe","فيتوتشيني كريب","كريب مقطّع شرائح مع صوصات مشكلة ومكسرات.",ONE(15)],
-  ["waffle","crepe-classic","كريب كلاسيك","كريب مع شوكولاتة بيضاء وبنية.",ONE(12)],
-  // حلويات
-  ["sweets","qt-fruit","قشطوطة فواكه وعسل","كيكة الحليب (قشطوطة) مع قشطة وفواكه طازة وعسل.",ONE(17)],
-  ["sweets","qt-pistachio","قشطوطة بستاشيو","قشطوطة مع كريمة الفستق الحلبي.",ONE(15)],
-  ["sweets","qt-lotus","قشطوطة لوتس","قشطوطة مع صوص اللوتس.",ONE(15)],
-  ["sweets","qt-nutella","قشطوطة نوتيلا","قشطوطة مع طبقة نوتيلا.",ONE(12)],
-  ["sweets","pancakes","ميني بانكيك","ميني بانكيك مع ثلاث صوصات للتغميس.",ONE(15)],
-  ["sweets","taiyaki","تياكي","كعكة يابانية على شكل سمكة، محشية حسب اختيارك.",[{k:"فستق",label:"فستق",price:12},{k:"لوتس",label:"لوتس",price:12},{k:"كيندر",label:"كيندر",price:12},{k:"نوتيلا",label:"نوتيلا",price:10}]],
-  ["sweets","fashafeesh","فشافيش","10 كرات فشافيش مع صوص الشوكولاتة. بتقدر تضيف صوص إضافي بـ ₪3.",[{k:"عادي",label:"عادي",price:10},{k:"+لوتس",label:"+ لوتس",price:13},{k:"+كيندر",label:"+ كيندر",price:13},{k:"+فستق",label:"+ فستق",price:13}]],
-  ["sweets","rice-fruit","رز بلبن فواكه وعسل","رز بالحليب مع فواكه طازة وعسل ومكسرات.",ONE(12)],
-  ["sweets","rice-lotus","رز بلبن لوتس","رز بالحليب مع صوص اللوتس.",ONE(12)],
-  ["sweets","rice-pistachio","رز بلبن بيستاشيو","رز بالحليب مع كريمة الفستق الحلبي.",ONE(12)],
-  ["sweets","rice-nutella","رز بلبن نوتيلا","رز بالحليب مع نوتيلا ومكسرات.",ONE(10)],
-  ["sweets","donuts","دونتس","دونتس محشي ومغطّى بالشوكولاتة.",ONE(8)],
-  ["sweets","cookies","كوكيز","كوكيز طري بقطع الشوكولاتة.",ONE(6)],
-].map(([cat, id, name, desc, opts]) => ({ cat, id, name, desc, opts, img: `assets/items/${id}.jpg` }));
-
-{
+/* Black Shot Café - صفحة الطلب
+   المنيو والأسعار والإعدادات بتنعدل من لوحة التحكم: /admin
+   (نسخة احتياطية للمنيو بملف data/menu.json) */
+(async () => {
+let DATA;
+try {
+  const r = await fetch("/api/menu", { cache: "no-store" });
+  if (!r.ok) throw 0;
+  DATA = await r.json();
+} catch (e) {
+  DATA = await (await fetch("data/menu.json", { cache: "no-cache" })).json();
+}
+const SET = DATA.settings || {};
+const CATS = DATA.categories.filter(c => DATA.items.some(i => i.cat === c.id && i.available !== false));
+const ITEMS = DATA.items.filter(i => i.available !== false && CATS.some(c => c.id === i.cat));
+const DELIVERY = Object.fromEntries((SET.delivery || []).map(d => [d.id, d]));
+const WHATSAPP_NUMBER = SET.whatsapp || "";
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+/* ---------- apply settings & theme ---------- */
+{
+  const r = document.documentElement.style, t = SET.theme || {};
+  if (t.accent) { r.setProperty("--or", t.accent); r.setProperty("--or2", t.accent); r.setProperty("--orSoft", `color-mix(in srgb, ${t.accent} 14%, white)`); }
+  if (t.ink) r.setProperty("--ink", t.ink);
+  if (t.bg) r.setProperty("--bg", t.bg);
+  const txt = (sel, v) => { const el = $(sel); if (el && v != null) el.textContent = v; };
+  txt("#hBadge", SET.heroBadge); txt("#hTitle", SET.heroTitle); txt("#hAccent", SET.heroAccent); txt("#hText", SET.heroText); txt("#hNote", SET.deliveryNote); txt("#dNote", SET.deliveryNote);
+  $("#hDelivery").innerHTML = (SET.delivery || []).map(d => `<div><b>₪${d.fee}</b><span>${esc(d.label)}</span></div>`).join("");
+  $("#fDelivery").textContent = (SET.delivery || []).map(d => `${d.label} ₪${d.fee}`).join(" • ");
+  if (SET.instagram) document.querySelectorAll(".ig").forEach(a => a.href = SET.instagram);
+  if (SET.open === false) { const b = $("#closed"); b.textContent = SET.closedText || "المحل مسكّر حالياً"; b.hidden = false; }
+  if (SET.name) document.title = SET.name + " | اطلب أونلاين";
+}
 const byId = Object.fromEntries(ITEMS.map(i => [i.id, i]));
 const catName = id => CATS.find(c => c.id === id).name;
-const priceTxt = it => it.opts.length === 2 && it.opts[0].k === "M"
-  ? `<span class="pr"><small>وسط</small>₪${it.opts[0].price}</span><span class="pr"><small>كبير</small>₪${it.opts[1].price}</span>`
+const priceTxt = it => it.opts.length > 1 && it.opts.length <= 3 && it.opts.every(o => o.label.length <= 6)
+  ? it.opts.map(o => `<span class="pr"><small>${esc(o.label)}</small>₪${o.price}</span>`).join("")
   : `<span class="pr">${it.opts.length > 1 ? "<small>من</small>" : ""}₪${Math.min(...it.opts.map(o => o.price))}</span>`;
 
 /* ---------- render menu ---------- */
@@ -159,9 +84,9 @@ document.querySelectorAll(".cat").forEach(s => spy.observe(s));
 
 /* ---------- cart state ---------- */
 let cart = [];
-try { cart = JSON.parse(localStorage.getItem("bs-cart") || "[]").filter(l => byId[l.id]); } catch (e) { cart = []; }
-const save = () => { try { localStorage.setItem("bs-cart", JSON.stringify(cart)); } catch (e) {} };
-const optOf = l => byId[l.id].opts.find(o => o.k === l.k) || byId[l.id].opts[0];
+try { cart = JSON.parse(localStorage.getItem("bs-cart2") || "[]").filter(l => byId[l.id]); } catch (e) { cart = []; }
+const save = () => { try { localStorage.setItem("bs-cart2", JSON.stringify(cart)); } catch (e) {} };
+const optOf = l => byId[l.id].opts.find(o => o.label === l.k) || byId[l.id].opts[0];
 const lineTotal = l => optOf(l).price * l.qty;
 const subtotal = () => cart.reduce((s, l) => s + lineTotal(l), 0);
 const count = () => cart.reduce((s, l) => s + l.qty, 0);
@@ -184,7 +109,7 @@ sheet.innerHTML = `<div class="sh-card" role="dialog" aria-modal="true" aria-lab
 document.body.appendChild(sheet);
 let cur = null, curK = "", curQ = 1;
 function openItem(id) {
-  cur = byId[id]; curK = cur.opts[0].k; curQ = 1;
+  cur = byId[id]; curK = cur.opts[0].label; curQ = 1;
   sheet.querySelector(".sh-img img").src = cur.img;
   sheet.querySelector(".sh-img img").alt = cur.name;
   sheet.querySelector(".sh-cat").textContent = catName(cur.cat);
@@ -193,14 +118,14 @@ function openItem(id) {
   sheet.querySelector(".sh-note").value = "";
   const o = sheet.querySelector(".sh-opts");
   o.hidden = cur.opts.length < 2;
-  o.innerHTML = cur.opts.length < 2 ? "" : `<span class="f-lbl">${cur.opts[0].k === "M" ? "اختر الحجم" : "اختر النوع"}</span><div class="opts">` +
-    cur.opts.map((op, i) => `<label><input type="radio" name="opt" value="${esc(op.k)}" ${i ? "" : "checked"}><span><em>${op.k === "M" || op.k === "L" ? `${op.label} ${op.k}` : esc(op.label)}</em><small>₪${op.price}</small></span></label>`).join("") + `</div>`;
+  o.innerHTML = cur.opts.length < 2 ? "" : `<span class="f-lbl">اختر الحجم أو النوع</span><div class="opts">` +
+    cur.opts.map((op, i) => `<label><input type="radio" name="opt" value="${esc(op.label)}" ${i ? "" : "checked"}><span><em>${esc(op.label)}</em><small>₪${op.price}</small></span></label>`).join("") + `</div>`;
   updSheet(); sheet.hidden = false; document.body.classList.add("lock");
   setTimeout(() => sheet.classList.add("in"), 20);
 }
 function updSheet() {
   sheet.querySelector(".sh-q").textContent = curQ;
-  sheet.querySelector(".sh-p").textContent = "₪" + (cur.opts.find(o => o.k === curK).price * curQ);
+  sheet.querySelector(".sh-p").textContent = "₪" + (cur.opts.find(o => o.label === curK).price * curQ);
 }
 function closeSheet() { sheet.classList.remove("in"); setTimeout(() => { sheet.hidden = true; if (!drawerOpen) document.body.classList.remove("lock"); }, 220); }
 sheet.addEventListener("click", e => {
@@ -226,7 +151,7 @@ $("#openCart").onclick = openCart; $("#floatCart").onclick = openCart;
 $("#closeCart").onclick = closeCart; scrim.onclick = closeCart;
 document.addEventListener("keydown", e => { if (e.key === "Escape") { if (!sheet.hidden) closeSheet(); else if (drawerOpen) closeCart(); } });
 
-function optLabel(l) { const o = optOf(l); return o.k === "M" || o.k === "L" ? `${o.label} ${o.k}` : o.label; }
+function optLabel(l) { return optOf(l).label; }
 function renderCart() {
   const n = count(), sub = subtotal();
   $("#cartCount").hidden = !n; $("#cartCount").textContent = n;
@@ -257,16 +182,23 @@ $("#cartList").addEventListener("click", e => {
 
 /* ---------- checkout ---------- */
 const form = $("#form");
-try { const c = JSON.parse(localStorage.getItem("bs-cust") || "{}"); ["name", "phone", "address"].forEach(k => { if (c[k]) form[k].value = c[k]; }); if (c.area) form.area.value = c.area; } catch (e) {}
-const mode = () => form.mode.value;
+let c0 = {};
+try { c0 = JSON.parse(localStorage.getItem("bs-cust") || "{}"); ["name", "phone", "address"].forEach(k => { if (c0[k]) form[k].value = c0[k]; }); } catch (e) {}
+const areasEl = document.querySelector(".areas");
+areasEl.innerHTML = (SET.delivery || []).map((d, i) => `<label><input type="radio" name="area" value="${esc(d.id)}" ${i ? "" : "checked"}><span><b>${esc(d.label)}</b><small>₪${d.fee}</small></span></label>`).join("");
+if (c0.area && DELIVERY[c0.area]) form.area.value = c0.area;
+if (!SET.pickup) { document.querySelector(".seg").hidden = true; }
+if (!(SET.delivery || []).length) { form.mode.value = "pickup"; document.querySelector(".seg").hidden = true; }
+const mode = () => (form.mode.value || "delivery");
 function totals() {
-  const del = mode() === "delivery" ? DELIVERY[form.area.value].fee : 0;
+  const ar = DELIVERY[form.area && form.area.value]; const del = mode() === "delivery" && ar ? ar.fee : 0;
   document.querySelectorAll(".del-only").forEach(el => el.hidden = mode() !== "delivery");
   $("#sSub").textContent = "₪" + subtotal(); $("#sDel").textContent = "₪" + del; $("#sTot").textContent = "₪" + (subtotal() + del);
 }
 form.addEventListener("change", totals);
 form.addEventListener("submit", e => {
   e.preventDefault();
+  if (SET.open === false) { $("#err").textContent = SET.closedText || "المحل مسكّر حالياً"; $("#err").hidden = false; return; }
   const err = $("#err"), f = form, isDel = mode() === "delivery";
   const name = f.name.value.trim(), phone = f.phone.value.trim(), addr = f.address.value.trim(), notes = f.notes.value.trim();
   const miss = [];
@@ -275,13 +207,13 @@ form.addEventListener("submit", e => {
   if (miss.length) { err.textContent = "الرجاء تعبئة: " + miss.join("، "); err.hidden = false; return; }
   err.hidden = true;
   try { localStorage.setItem("bs-cust", JSON.stringify({ name, phone, address: addr, area: f.area.value })); } catch (e) {}
-  const sub = subtotal(), area = DELIVERY[f.area.value], del = isDel ? area.fee : 0;
+  const sub = subtotal(), area = DELIVERY[f.area && f.area.value] || { label: "", fee: 0 }, del = isDel ? area.fee : 0;
   const lines = cart.map((l, i) => {
     const it = byId[l.id], ol = optLabel(l);
     return `${i + 1}) ${it.name}${ol ? ` (${ol})` : ""} × ${l.qty} = ₪${lineTotal(l)}${l.note ? `\n   📝 ${l.note}` : ""}`;
   });
   const msg = [
-    "🧾 *طلب جديد - Black Shot Café*", "",
+    `🧾 *طلب جديد - ${SET.name || "Black Shot Café"}*`, "",
     ...lines, "",
     `المجموع: ₪${sub}`,
     isDel ? `التوصيل (${area.label}): ₪${del}` : "الاستلام: من المحل",
@@ -291,7 +223,7 @@ form.addEventListener("submit", e => {
     notes ? `📝 ملاحظات: ${notes}` : "",
   ].filter((x, i, a) => x !== "" || a[i - 1] !== "").join("\n");
   const num = WHATSAPP_NUMBER.replace(/\D/g, "");
-  const url = (/^0+$/.test(num.slice(3)) ? "https://wa.me/" : `https://wa.me/${num}`) + "?text=" + encodeURIComponent(msg);
+  const url = (num.length >= 9 && !/^9?7?[02]0+$/.test(num) ? `https://wa.me/${num}` : "https://wa.me/") + "?text=" + encodeURIComponent(msg);
   window.open(url, "_blank") || (location.href = url);
 });
 
@@ -300,4 +232,4 @@ let tt;
 function toast(t) { const el = $("#toast"); el.textContent = t; el.classList.add("on"); clearTimeout(tt); tt = setTimeout(() => el.classList.remove("on"), 2200); }
 
 renderCart();
-}
+})();

@@ -1,0 +1,1322 @@
+{
+ "version": 1,
+ "settings": {
+  "name": "Black Shot Café",
+  "whatsapp": "",
+  "instagram": "https://www.instagram.com/black_.shot.1",
+  "heroBadge": "🛵 توصيل سريع لباب البيت",
+  "heroTitle": "اطلب مشروبك المفضّل",
+  "heroAccent": "بكبسة زر",
+  "heroText": "ميلك شيك، سموذي، كوكتيلات فواكه طبيعية، موهيتو، آيسات، ووافل وكريب طازة.",
+  "theme": {
+   "accent": "#f7931e",
+   "ink": "#121212",
+   "bg": "#f7f6f3"
+  },
+  "delivery": [
+   {
+    "id": "tubas",
+    "label": "داخل طوباس",
+    "fee": 7
+   },
+   {
+    "id": "near",
+    "label": "المناطق المجاورة",
+    "fee": 15
+   }
+  ],
+  "deliveryNote": "لا يوجد توصيل لباقي المدن حالياً",
+  "pickup": true,
+  "open": true,
+  "closedText": "المحل مسكّر حالياً، بنرجع نستقبل الطلبات قريباً"
+ },
+ "categories": [
+  {
+   "id": "milkshake",
+   "name": "ميلك شيك",
+   "emoji": "🥤"
+  },
+  {
+   "id": "smoothie",
+   "name": "سموذي",
+   "emoji": "🍹"
+  },
+  {
+   "id": "cocktail",
+   "name": "كوكتيل فواكه",
+   "emoji": "🍓"
+  },
+  {
+   "id": "mojito",
+   "name": "موهيتو",
+   "emoji": "🍋"
+  },
+  {
+   "id": "iced",
+   "name": "آيسات",
+   "emoji": "🧊"
+  },
+  {
+   "id": "waffle",
+   "name": "وافل وكريب",
+   "emoji": "🧇"
+  },
+  {
+   "id": "sweets",
+   "name": "حلويات",
+   "emoji": "🍰"
+  }
+ ],
+ "items": [
+  {
+   "id": "pistachio-dubai",
+   "cat": "milkshake",
+   "name": "بيستاشيو دبي",
+   "desc": "حليب وآيس كريم مع كريمة الفستق وشعيرية الكنافة المحمصة على طريقة شوكولاتة دبي.",
+   "img": "assets/items/pistachio-dubai.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "cornetto",
+   "cat": "milkshake",
+   "name": "كورنيتو",
+   "desc": "ميلك شيك فانيلا مع صوص الشوكولاتة وقطع بسكويت الكورنيتو المقرمش.",
+   "img": "assets/items/cornetto.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "bamba",
+   "cat": "milkshake",
+   "name": "بمبا",
+   "desc": "ميلك شيك بطعم زبدة الفول السوداني مع صوص الكراميل وقطع البمبا.",
+   "img": "assets/items/bamba.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "cornflakes",
+   "cat": "milkshake",
+   "name": "كورن فلكس",
+   "desc": "حليب وآيس كريم فانيلا مع الكورن فلكس المقرمش وصوص الكراميل.",
+   "img": "assets/items/cornflakes.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "ms-blueberry",
+   "cat": "milkshake",
+   "name": "بلوبيري",
+   "desc": "ميلك شيك فانيلا مع صوص التوت الأزرق.",
+   "img": "assets/items/ms-blueberry.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "ms-strawberry",
+   "cat": "milkshake",
+   "name": "فراولة",
+   "desc": "ميلك شيك فانيلا مع الفراولة وصوص الفراولة.",
+   "img": "assets/items/ms-strawberry.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "mastic",
+   "cat": "milkshake",
+   "name": "مستكة عربية",
+   "desc": "ميلك شيك بنكهة المستكة العربية مع رشة فستق حلبي.",
+   "img": "assets/items/mastic.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "pistachio-halawa",
+   "cat": "milkshake",
+   "name": "بيستاشيو حلاوة",
+   "desc": "ميلك شيك فستق حلبي مع قطع الحلاوة الطحينية.",
+   "img": "assets/items/pistachio-halawa.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "tiramisu",
+   "cat": "milkshake",
+   "name": "تيراميسو",
+   "desc": "ميلك شيك قهوة وماسكاربوني مع بسكويت ورشة كاكاو على الوجه.",
+   "img": "assets/items/tiramisu.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "lotus",
+   "cat": "milkshake",
+   "name": "لوتس",
+   "desc": "ميلك شيك فانيلا مع صوص اللوتس وبسكويت اللوتس المطحون.",
+   "img": "assets/items/lotus.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "cerelac",
+   "cat": "milkshake",
+   "name": "سيريلاك",
+   "desc": "ميلك شيك بطعم السيريلاك مع صوص الكراميل.",
+   "img": "assets/items/cerelac.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "nutella",
+   "cat": "milkshake",
+   "name": "نوتيلا",
+   "desc": "ميلك شيك شوكولاتة غني بالنوتيلا.",
+   "img": "assets/items/nutella.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "kinder",
+   "cat": "milkshake",
+   "name": "كيندر",
+   "desc": "ميلك شيك حليب مع شوكولاتة كيندر وصوص الشوكولاتة.",
+   "img": "assets/items/kinder.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "candy",
+   "cat": "milkshake",
+   "name": "كاندي",
+   "desc": "ميلك شيك ملوّن بنكهة الحلوى والسكاكر للأطفال والكبار.",
+   "img": "assets/items/candy.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "smurf",
+   "cat": "milkshake",
+   "name": "سنافر",
+   "desc": "ميلك شيك أزرق بنكهة العلكة مع صوص الفراولة.",
+   "img": "assets/items/smurf.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "oreo",
+   "cat": "milkshake",
+   "name": "أوريو",
+   "desc": "ميلك شيك فانيلا مع بسكويت الأوريو المطحون وصوص الشوكولاتة.",
+   "img": "assets/items/oreo.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "lemon-mint",
+   "cat": "smoothie",
+   "name": "ليمون ونعنع",
+   "desc": "ليمون طازج مع نعنع وثلج مجروش.",
+   "img": "assets/items/lemon-mint.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 6
+    },
+    {
+     "label": "كبير",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "peach",
+   "cat": "smoothie",
+   "name": "خوخ",
+   "desc": "سموذي خوخ مثلج ومنعش.",
+   "img": "assets/items/peach.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 6
+    },
+    {
+     "label": "كبير",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "kiwi",
+   "cat": "smoothie",
+   "name": "كيوي",
+   "desc": "سموذي كيوي مثلج.",
+   "img": "assets/items/kiwi.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 6
+    },
+    {
+     "label": "كبير",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "pineapple",
+   "cat": "smoothie",
+   "name": "أناناس",
+   "desc": "سموذي أناناس استوائي مثلج.",
+   "img": "assets/items/pineapple.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 6
+    },
+    {
+     "label": "كبير",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "blue-ocean",
+   "cat": "smoothie",
+   "name": "بلو أوشن",
+   "desc": "سموذي أزرق بنكهة الفواكه الاستوائية.",
+   "img": "assets/items/blue-ocean.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 6
+    },
+    {
+     "label": "كبير",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "passiflora",
+   "cat": "smoothie",
+   "name": "بسفلورا",
+   "desc": "سموذي فاكهة الباشن فروت (بسفلورا).",
+   "img": "assets/items/passiflora.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 6
+    },
+    {
+     "label": "كبير",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "mango",
+   "cat": "smoothie",
+   "name": "مانجا",
+   "desc": "سموذي مانجا مثلج.",
+   "img": "assets/items/mango.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 6
+    },
+    {
+     "label": "كبير",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "passion",
+   "cat": "smoothie",
+   "name": "ستريشن",
+   "desc": "سموذي ستريشن بنكهة الفواكه الحمراء.",
+   "img": "assets/items/passion.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 6
+    },
+    {
+     "label": "كبير",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "sm-blueberry",
+   "cat": "smoothie",
+   "name": "بلوبيري",
+   "desc": "سموذي توت أزرق مثلج.",
+   "img": "assets/items/sm-blueberry.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 6
+    },
+    {
+     "label": "كبير",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "pinacolada",
+   "cat": "smoothie",
+   "name": "بنكولادا",
+   "desc": "أناناس وجوز الهند مع لمسة بلو كوراساو.",
+   "img": "assets/items/pinacolada.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 6
+    },
+    {
+     "label": "كبير",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "sm-strawberry",
+   "cat": "smoothie",
+   "name": "فراولة",
+   "desc": "سموذي فراولة مثلج.",
+   "img": "assets/items/sm-strawberry.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 6
+    },
+    {
+     "label": "كبير",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "orange",
+   "cat": "smoothie",
+   "name": "برتقال",
+   "desc": "سموذي برتقال مثلج.",
+   "img": "assets/items/orange.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 6
+    },
+    {
+     "label": "كبير",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "green-apple",
+   "cat": "smoothie",
+   "name": "تفاح أخضر",
+   "desc": "سموذي تفاح أخضر حامض ومنعش.",
+   "img": "assets/items/green-apple.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 6
+    },
+    {
+     "label": "كبير",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "raspberry",
+   "cat": "smoothie",
+   "name": "رازبيري",
+   "desc": "سموذي توت أحمر (رازبيري).",
+   "img": "assets/items/raspberry.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 6
+    },
+    {
+     "label": "كبير",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "fakhfakhina",
+   "cat": "cocktail",
+   "name": "فخفخينا",
+   "desc": "كوكتيل فواكه طبيعية مشكلة مع آيس كريم وقشطة وفواكه طازة على الوجه.",
+   "img": "assets/items/fakhfakhina.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "bongli",
+   "cat": "cocktail",
+   "name": "بونغلي",
+   "desc": "كوكتيل فواكه طبيعية مع قطع فواكه طازة.",
+   "img": "assets/items/bongli.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "cat": "cocktail",
+   "name": "شيك فتنس",
+   "desc": "حليب وموز وتمر وشوفان ومكسرات، مشروب صحي ومشبع.",
+   "img": "assets/items/fitness.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "mandarin",
+   "cat": "cocktail",
+   "name": "مندرين",
+   "desc": "كوكتيل مندرين وفواكه طبيعية مع قطع فواكه.",
+   "img": "assets/items/mandarin.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "relax",
+   "cat": "cocktail",
+   "name": "ريلاكس",
+   "desc": "كوكتيل مانجا وفواكه استوائية مع قطع مانجا طازة.",
+   "img": "assets/items/relax.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "avocado",
+   "cat": "cocktail",
+   "name": "أفوكادو",
+   "desc": "أفوكادو طبيعي مع الحليب والعسل، مزيّن بالقشطة والمكسرات.",
+   "img": "assets/items/avocado.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 10
+    },
+    {
+     "label": "كبير",
+     "price": 14
+    }
+   ]
+  },
+  {
+   "id": "qishta-honey",
+   "cat": "cocktail",
+   "name": "قشطة وعسل",
+   "desc": "كوكتيل فواكه مع القشطة البلدي والعسل والمكسرات.",
+   "img": "assets/items/qishta-honey.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 10
+    },
+    {
+     "label": "كبير",
+     "price": 14
+    }
+   ]
+  },
+  {
+   "id": "mj-citrus",
+   "cat": "mojito",
+   "name": "مكس حوامض",
+   "desc": "موهيتو ليمون ونعنع مع مزيج الحوامض والصودا.",
+   "img": "assets/items/mj-citrus.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "mj-blueberry",
+   "cat": "mojito",
+   "name": "بلوبيري",
+   "desc": "موهيتو بالتوت الأزرق والنعنع والصودا.",
+   "img": "assets/items/mj-blueberry.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "mj-black",
+   "cat": "mojito",
+   "name": "بلاك",
+   "desc": "موهيتو بلاك شوت الخاص بطبقات ملوّنة.",
+   "img": "assets/items/mj-black.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "mj-tropical",
+   "cat": "mojito",
+   "name": "مكس إستوائي",
+   "desc": "موهيتو بالفواكه الاستوائية والنعنع.",
+   "img": "assets/items/mj-tropical.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "mj-orange",
+   "cat": "mojito",
+   "name": "أورنس",
+   "desc": "موهيتو برتقال مع شرائح برتقال ونعنع.",
+   "img": "assets/items/mj-orange.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "caramel",
+   "cat": "iced",
+   "name": "آيس كراميل",
+   "desc": "إسبريسو مع حليب بارد وصوص الكراميل والثلج.",
+   "img": "assets/items/caramel.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "ic-pistachio",
+   "cat": "iced",
+   "name": "آيس بيستاشيو",
+   "desc": "إسبريسو مع حليب بارد وصوص الفستق الحلبي.",
+   "img": "assets/items/ic-pistachio.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "mocha",
+   "cat": "iced",
+   "name": "آيس موكا",
+   "desc": "إسبريسو مع شوكولاتة وحليب بارد.",
+   "img": "assets/items/mocha.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "spanish",
+   "cat": "iced",
+   "name": "آيس سبانش",
+   "desc": "سبانش لاتيه بارد بالحليب المكثّف المحلّى.",
+   "img": "assets/items/spanish.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "vanilla",
+   "cat": "iced",
+   "name": "آيس فانيلا",
+   "desc": "إسبريسو مع حليب بارد وسيرب الفانيلا.",
+   "img": "assets/items/vanilla.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 8
+    },
+    {
+     "label": "كبير",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "iced-coffee",
+   "cat": "iced",
+   "name": "آيس كوفي",
+   "desc": "قهوة باردة كلاسيكية مع الحليب والثلج.",
+   "img": "assets/items/iced-coffee.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 6
+    },
+    {
+     "label": "كبير",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "peach-tea",
+   "cat": "iced",
+   "name": "آيس تي خوخ",
+   "desc": "شاي مثلج بنكهة الخوخ.",
+   "img": "assets/items/peach-tea.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "وسط",
+     "price": 6
+    },
+    {
+     "label": "كبير",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "waffle-qishta",
+   "cat": "waffle",
+   "name": "وافل قشطة شامية",
+   "desc": "وافل مع قشطة شامية وفواكه طازة (فراولة، موز، توت) وعسل.",
+   "img": "assets/items/waffle-qishta.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 20
+    }
+   ]
+  },
+  {
+   "id": "waffle-italiano",
+   "cat": "waffle",
+   "name": "وافل إيطاليانو",
+   "desc": "وافل مع شوكولاتة وموز وبسكويت ومكسرات.",
+   "img": "assets/items/waffle-italiano.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 17
+    }
+   ]
+  },
+  {
+   "id": "sushi-crepe",
+   "cat": "waffle",
+   "name": "سوشي كريب",
+   "desc": "كريب ملفوف ومقطّع على شكل سوشي مع شوكولاتة وكيندر.",
+   "img": "assets/items/sushi-crepe.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 17
+    }
+   ]
+  },
+  {
+   "id": "crepe-dubai",
+   "cat": "waffle",
+   "name": "كريب دبي",
+   "desc": "كريب محشي كريمة فستق وكنافة محمصة على طريقة شوكولاتة دبي.",
+   "img": "assets/items/crepe-dubai.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 17
+    }
+   ]
+  },
+  {
+   "id": "waffle-classic",
+   "cat": "waffle",
+   "name": "وافل كلاسيك",
+   "desc": "وافل مع شوكولاتة بيضاء وبنية.",
+   "img": "assets/items/waffle-classic.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 15
+    }
+   ]
+  },
+  {
+   "id": "waffle-pistachio",
+   "cat": "waffle",
+   "name": "وافل فستق",
+   "desc": "وافل مع كريمة الفستق ورشة فستق حلبي.",
+   "img": "assets/items/waffle-pistachio.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 15
+    }
+   ]
+  },
+  {
+   "id": "waffle-lotus",
+   "cat": "waffle",
+   "name": "وافل لوتس",
+   "desc": "وافل مع صوص اللوتس وبسكويت لوتس مطحون.",
+   "img": "assets/items/waffle-lotus.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 15
+    }
+   ]
+  },
+  {
+   "id": "waffle-kinder",
+   "cat": "waffle",
+   "name": "وافل كيندر",
+   "desc": "وافل مع شوكولاتة كيندر وصوص الشوكولاتة.",
+   "img": "assets/items/waffle-kinder.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 15
+    }
+   ]
+  },
+  {
+   "id": "crepe-pistachio",
+   "cat": "waffle",
+   "name": "كريب فستق",
+   "desc": "كريب محشي كريمة الفستق مع رشة فستق حلبي.",
+   "img": "assets/items/crepe-pistachio.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 15
+    }
+   ]
+  },
+  {
+   "id": "crepe-lotus",
+   "cat": "waffle",
+   "name": "كريب لوتس",
+   "desc": "كريب محشي صوص اللوتس وبسكويت لوتس.",
+   "img": "assets/items/crepe-lotus.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 15
+    }
+   ]
+  },
+  {
+   "id": "crepe-kinder",
+   "cat": "waffle",
+   "name": "كريب كيندر",
+   "desc": "كريب محشي شوكولاتة كيندر.",
+   "img": "assets/items/crepe-kinder.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 15
+    }
+   ]
+  },
+  {
+   "id": "fettuccine-crepe",
+   "cat": "waffle",
+   "name": "فيتوتشيني كريب",
+   "desc": "كريب مقطّع شرائح مع صوصات مشكلة ومكسرات.",
+   "img": "assets/items/fettuccine-crepe.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 15
+    }
+   ]
+  },
+  {
+   "id": "crepe-classic",
+   "cat": "waffle",
+   "name": "كريب كلاسيك",
+   "desc": "كريب مع شوكولاتة بيضاء وبنية.",
+   "img": "assets/items/crepe-classic.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "qt-fruit",
+   "cat": "sweets",
+   "name": "قشطوطة فواكه وعسل",
+   "desc": "كيكة الحليب (قشطوطة) مع قشطة وفواكه طازة وعسل.",
+   "img": "assets/items/qt-fruit.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 17
+    }
+   ]
+  },
+  {
+   "id": "qt-pistachio",
+   "cat": "sweets",
+   "name": "قشطوطة بستاشيو",
+   "desc": "قشطوطة مع كريمة الفستق الحلبي.",
+   "img": "assets/items/qt-pistachio.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 15
+    }
+   ]
+  },
+  {
+   "id": "qt-lotus",
+   "cat": "sweets",
+   "name": "قشطوطة لوتس",
+   "desc": "قشطوطة مع صوص اللوتس.",
+   "img": "assets/items/qt-lotus.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 15
+    }
+   ]
+  },
+  {
+   "id": "qt-nutella",
+   "cat": "sweets",
+   "name": "قشطوطة نوتيلا",
+   "desc": "قشطوطة مع طبقة نوتيلا.",
+   "img": "assets/items/qt-nutella.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "pancakes",
+   "cat": "sweets",
+   "name": "ميني بانكيك",
+   "desc": "ميني بانكيك مع ثلاث صوصات للتغميس.",
+   "img": "assets/items/pancakes.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 15
+    }
+   ]
+  },
+  {
+   "id": "taiyaki",
+   "cat": "sweets",
+   "name": "تياكي",
+   "desc": "كعكة يابانية على شكل سمكة، محشية حسب اختيارك.",
+   "img": "assets/items/taiyaki.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "فستق",
+     "price": 12
+    },
+    {
+     "label": "لوتس",
+     "price": 12
+    },
+    {
+     "label": "كيندر",
+     "price": 12
+    },
+    {
+     "label": "نوتيلا",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "fashafeesh",
+   "cat": "sweets",
+   "name": "فشافيش",
+   "desc": "10 كرات فشافيش مع صوص الشوكولاتة. بتقدر تضيف صوص إضافي بـ ₪3.",
+   "img": "assets/items/fashafeesh.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "عادي",
+     "price": 10
+    },
+    {
+     "label": "+ لوتس",
+     "price": 13
+    },
+    {
+     "label": "+ كيندر",
+     "price": 13
+    },
+    {
+     "label": "+ فستق",
+     "price": 13
+    }
+   ]
+  },
+  {
+   "id": "rice-fruit",
+   "cat": "sweets",
+   "name": "رز بلبن فواكه وعسل",
+   "desc": "رز بالحليب مع فواكه طازة وعسل ومكسرات.",
+   "img": "assets/items/rice-fruit.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "rice-lotus",
+   "cat": "sweets",
+   "name": "رز بلبن لوتس",
+   "desc": "رز بالحليب مع صوص اللوتس.",
+   "img": "assets/items/rice-lotus.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "rice-pistachio",
+   "cat": "sweets",
+   "name": "رز بلبن بيستاشيو",
+   "desc": "رز بالحليب مع كريمة الفستق الحلبي.",
+   "img": "assets/items/rice-pistachio.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 12
+    }
+   ]
+  },
+  {
+   "id": "rice-nutella",
+   "cat": "sweets",
+   "name": "رز بلبن نوتيلا",
+   "desc": "رز بالحليب مع نوتيلا ومكسرات.",
+   "img": "assets/items/rice-nutella.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 10
+    }
+   ]
+  },
+  {
+   "id": "donuts",
+   "cat": "sweets",
+   "name": "دونتس",
+   "desc": "دونتس محشي ومغطّى بالشوكولاتة.",
+   "img": "assets/items/donuts.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 8
+    }
+   ]
+  },
+  {
+   "id": "cookies",
+   "cat": "sweets",
+   "name": "كوكيز",
+   "desc": "كوكيز طري بقطع الشوكولاتة.",
+   "img": "assets/items/cookies.jpg",
+   "available": true,
+   "opts": [
+    {
+     "label": "",
+     "price": 6
+    }
+   ]
+  }
+ ]
+}

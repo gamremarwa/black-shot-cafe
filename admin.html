@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>لوحة التحكم | Black Shot Café</title>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<section id="login" class="login">
+  <form class="card" id="loginForm">
+    <img src="assets/logo-black.png" alt="" width="72" height="72">
+    <h1>لوحة التحكم</h1>
+    <p>أدخل كلمة السر للدخول</p>
+    <input type="password" id="pw" autocomplete="current-password" placeholder="كلمة السر" required>
+    <button class="btn pri" type="submit">دخول</button>
+    <p class="err" id="loginErr" hidden></p>
+    <a href="/" class="muted">← الرجوع للموقع</a>
+  </form>
+</section>
+
+<div id="app" hidden>
+  <header class="top">
+    <div class="wrap top-in">
+      <div class="ttl"><img src="assets/logo-black.png" alt="" width="36" height="36"><b>لوحة التحكم</b></div>
+      <div class="acts">
+        <a class="btn ghost" href="/" target="_blank" rel="noopener">عرض الموقع ↗</a>
+        <button class="btn pri" id="saveBtn" disabled>حفظ التغييرات</button>
+        <button class="btn ghost" id="logout" title="خروج">خروج</button>
+      </div>
+    </div>
+    <nav class="wrap tabs" role="tablist">
+      <button class="on" data-tab="items">الأصناف</button>
+      <button data-tab="cats">التصنيفات</button>
+      <button data-tab="settings">الإعدادات والثيم</button>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section id="tab-items">
+      <div class="toolbar">
+        <select id="fCat" aria-label="التصنيف"></select>
+        <input id="fQ" type="search" placeholder="ابحث عن صنف…">
+        <button class="btn pri" id="addItem">+ صنف جديد</button>
+      </div>
+      <div id="itemsList"></div>
+    </section>
+
+    <section id="tab-cats" hidden>
+      <div class="toolbar"><p class="muted">رتّب التصنيفات بالأسهم. التصنيف اللي فيه أصناف ما بينحذف قبل ما تنقل أو تحذف أصنافه.</p><button class="btn pri" id="addCat">+ تصنيف جديد</button></div>
+      <div id="catsList"></div>
+    </section>
+
+    <section id="tab-settings" hidden>
+      <div class="grid2">
+        <div class="panel">
+          <h2>معلومات المحل</h2>
+          <label class="f"><span>اسم المحل</span><input data-s="name"></label>
+          <label class="f"><span>رقم الواتساب لاستقبال الطلبات</span><input data-s="whatsapp" dir="ltr" inputmode="tel" placeholder="970599123456"><small>بالصيغة الدولية بدون + وبدون صفر بالبداية. مثال: 970599123456</small></label>
+          <label class="f"><span>رابط الانستغرام</span><input data-s="instagram" dir="ltr"></label>
+          <label class="sw"><input type="checkbox" data-s="open"><span></span><b>المحل مفتوح ويستقبل طلبات</b></label>
+          <label class="f"><span>الرسالة لما المحل مسكّر</span><input data-s="closedText"></label>
+        </div>
+        <div class="panel">
+          <h2>الواجهة</h2>
+          <label class="f"><span>الشارة فوق العنوان</span><input data-s="heroBadge"></label>
+          <label class="f"><span>العنوان</span><input data-s="heroTitle"></label>
+          <label class="f"><span>الجزء الملوّن من العنوان</span><input data-s="heroAccent"></label>
+          <label class="f"><span>الوصف</span><textarea data-s="heroText" rows="2"></textarea></label>
+        </div>
+        <div class="panel">
+          <h2>الألوان</h2>
+          <div class="presets" id="presets"></div>
+          <div class="colors">
+            <label><input type="color" data-t="accent"><span>اللون الأساسي (الأزرار والأسعار)</span></label>
+            <label><input type="color" data-t="ink"><span>لون النص والأزرار الداكنة</span></label>
+            <label><input type="color" data-t="bg"><span>لون الخلفية</span></label>
+          </div>
+          <div class="swatch" id="swatch"><b>معاينة</b><span class="sw-btn">أضف للسلة</span><span class="sw-price">₪12</span></div>
+        </div>
+        <div class="panel">
+          <h2>التوصيل</h2>
+          <div id="delList"></div>
+          <button class="btn ghost" id="addDel">+ منطقة توصيل</button>
+          <label class="f"><span>ملاحظة التوصيل</span><input data-s="deliveryNote"></label>
+          <label class="sw"><input type="checkbox" data-s="pickup"><span></span><b>السماح بالاستلام من المحل</b></label>
+        </div>
+        <div class="panel">
+          <h2>نسخة احتياطية</h2>
+          <p class="muted">نزّل نسخة من كل المنيو والإعدادات، أو ارجع لنسخة قديمة.</p>
+          <div class="row">
+            <button class="btn ghost" id="exportBtn">تنزيل نسخة</button>
+            <label class="btn ghost">استيراد نسخة<input type="file" id="importFile" accept="application/json" hidden></label>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<dialog id="itemDlg">
+  <form method="dialog" id="itemForm" class="dlg">
+    <div class="dlg-h"><h2 id="dlgTitle">تعديل صنف</h2><button class="x" value="cancel" formnovalidate aria-label="إغلاق">✕</button></div>
+    <div class="dlg-b">
+      <div class="imgbox">
+        <img id="iImg" alt="">
+        <div>
+          <label class="btn ghost">📷 تغيير الصورة<input type="file" id="iFile" accept="image/*" hidden></label>
+          <p class="muted sm" id="iImgNote">الصورة بتنضغط تلقائياً قبل الرفع.</p>
+        </div>
+      </div>
+      <label class="f"><span>اسم الصنف</span><input id="iName" required></label>
+      <label class="f"><span>التصنيف</span><select id="iCat"></select></label>
+      <label class="f"><span>الوصف والمكونات</span><textarea id="iDesc" rows="2"></textarea></label>
+      <div class="f">
+        <span>الأحجام والأسعار</span>
+        <div id="iOpts"></div>
+        <div class="row">
+          <button type="button" class="btn ghost sm" id="addOpt">+ حجم / نوع</button>
+          <button type="button" class="btn ghost sm" data-preset="ml">وسط وكبير</button>
+          <button type="button" class="btn ghost sm" data-preset="one">سعر واحد</button>
+        </div>
+        <small class="muted">لو الصنف إله سعر واحد، اترك اسم الحجم فاضي.</small>
+      </div>
+      <label class="sw"><input type="checkbox" id="iAvail"><span></span><b>متوفّر (بيظهر بالموقع)</b></label>
+    </div>
+    <div class="dlg-f">
+      <button class="btn danger" type="button" id="delItem">حذف الصنف</button>
+      <span class="sp"></span>
+      <button class="btn ghost" value="cancel" formnovalidate>إلغاء</button>
+      <button class="btn pri" value="ok" id="okItem">تم</button>
+    </div>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="admin.js"></script>
+</body>
+</html>
